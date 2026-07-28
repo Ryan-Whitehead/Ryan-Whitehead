@@ -44,10 +44,3 @@ A 25-minute focus timer.
 **Data:** PostgreSQL, Prisma ORM
 **Other:** JWT/bcrypt auth, MCP SDK, REST APIs, Active Directory, Network Security
 
----
-
-### 📈 GitHub Stats
-
-![Ryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ryan-Whitehead&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Whitehead&layout=compact)
-
