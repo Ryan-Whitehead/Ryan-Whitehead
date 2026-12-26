@@ -1,46 +1,34 @@
-# Hi, I'm Ryan Whitehead 👋
+# Ryan Whitehead
 
-CS student at CUNY Hunter College, building full-stack apps, AI-connected tools, and small security utilities on the side.
+I'm finishing my computer science degree at Hunter College in New York (December 2026). I'm also an operations manager at Crothall Healthcare, and I did a desktop and networking internship at Kings County Hospital.
 
-- 🎓 BS Computer Science, CUNY – Hunter College (2023 – 2026)
-- 💼 Operations Manager @ Crothall Healthcare — previously Systems Analyst there, and a Desktop & Networking Intern at NYC H+H Kings County Hospital Center
-- 🔭 Currently building tools that connect LLMs to real-world APIs (see Alpaca MCP Server below)
-- 🌱 Coursework: Data Structures & Algorithms, OOP, Software Analysis & Design, Databases, Network Security, Web Dev, AI, Automation Engineering
-- 📫 [ryan.whitehead.work@gmail.com](mailto:ryan.whitehead.work@gmail.com) · [LinkedIn](https://linkedin.com/in/ryan-whitehead1)
+Most of what's on here started as something from work or a class.
 
----
+## What I've been working on
 
-### 🛠️ Featured Projects
+**Recipe Recommender** ([try it](https://reciperecommender.tech), [code](https://github.com/ArunSisarran/Capstone-Project))
+Take a picture of your fridge and get recipes you can make with what's in it. This was my capstone with Arun Sisarran and Irene He He. I did the backend in FastAPI and Postgres: accounts, password resets, matching recipes to ingredients, and importing recipes from TheMealDB. I also put it online, on a VPS with Docker and Caddy.
 
-**[Alpaca MCP Server](https://github.com/Ryan-Whitehead/Alpaca-mcp-server)**
-TypeScript MCP server exposing seven tools (account info, quotes, historical bars, order placement/cancellation) that let Claude manage an Alpaca paper-trading account through natural language. Includes a three-layer safety design: a paper-only startup check, a pre-flight notional guardrail capping order size at $1,000, and a classified error system for stable, model-readable failures.
-`TypeScript · MCP SDK · Claude Desktop · Alpaca Trading API · Node.js`
+**[Fwatch](https://github.com/Ryan-Whitehead/Fwatch-Foreclosure-Automation-Detection)**
+Checks the Warren County, NJ foreclosure sale page twice a day and writes up what's new, what changed and what's gone. The page lists defendants by name, so the parser skips that field and it never ends up in the database. Python, SQLite and a systemd timer.
 
-**[Tamagotchi Battle](https://github.com/Ryan-Whitehead/Tamagotchi-battle-initial)** · [Live Demo](https://tamagotchi-battle-five.vercel.app/)
-Full-stack virtual pet game with JWT-authenticated accounts, a Prisma/PostgreSQL data layer, and an auto-decay stat system (hunger, happiness, energy) driving turn-based combat. Type-advantage battle system (Fire/Water/Grass) with formula-driven attack/defense and an XP/leveling loop.
-`React 18 · Vite · Chakra UI · Express.js · Prisma · PostgreSQL · JWT`
+**[Patient Room Turnover Tracker](https://github.com/Ryan-Whitehead/patient-room-turnover-tracker)**
+Follows hospital rooms from dirty to cleaning to inspection to ready. This was for my database class, so most of the rules are in the database itself (stored procedures and a trigger), with a small Flask app on top.
 
-**[Password Manager](https://github.com/Ryan-Whitehead/Password-Manager)**
-`C++`
+**[Linen Ops](https://github.com/Ryan-Whitehead/linen-ops)**
+Lab coat requests and returns for a hospital. Staff put in a ticket, the linen team fills it, and returns get logged. React and Supabase.
 
-**[File Analyzer](https://github.com/Ryan-Whitehead/File-Analyzer)**
-Python tool to analyze file signatures and detect security risks.
-`Python`
+**[Mastermind agent](https://github.com/Ryan-Whitehead/CSCI_350_HGI_Project)**
+An agent that plays Mastermind, from my AI class. Python.
 
-**[Pomodoro Timer](https://github.com/Ryan-Whitehead/Pomodoro-Timer)**
-A 25-minute focus timer.
-`JavaScript`
+## Older projects
 
-**[Visual OSINT Toolkit](https://github.com/Ryan-Whitehead/Visual-OSINT-Toolkit)** *(archived)*
-`Python`
+- [Alpaca MCP server](https://github.com/Ryan-Whitehead/Alpaca-mcp-server): lets Claude look up quotes and place orders in an Alpaca paper trading account. It won't start on a live account. TypeScript.
+- [Tamagotchi Battle](https://github.com/Ryan-Whitehead/Tamagotchi-battle-initial) ([play it](https://tamagotchi-battle-five.vercel.app/)): raise a pet, then fight with it. React, Express and Postgres.
+- [EVS cart repair form](https://github.com/Ryan-Whitehead/evs-cart-repair-form): English/Spanish form for reporting broken hospital cleaning carts. Next.js.
+- [File Analyzer](https://github.com/Ryan-Whitehead/File-Analyzer): checks file signatures for anything suspicious. Python.
+- [Password Manager](https://github.com/Ryan-Whitehead/Password-Manager): C++.
 
----
+I mostly write Python, JavaScript/TypeScript and SQL.
 
-### 💻 Tech Stack
-
-**Languages:** TypeScript, JavaScript, Python, C++, SQL
-**Frontend:** React, Vite, Chakra UI
-**Backend:** Node.js, Express.js
-**Data:** PostgreSQL, Prisma ORM
-**Other:** JWT/bcrypt auth, MCP SDK, REST APIs, Active Directory, Network Security
-
+You can reach me at [ryan.whitehead.work@gmail.com](mailto:ryan.whitehead.work@gmail.com) or on [LinkedIn](https://linkedin.com/in/ryan-whitehead1).
