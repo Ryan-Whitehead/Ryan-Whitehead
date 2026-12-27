@@ -6,6 +6,8 @@ Most of what's on here started as something from work or a class.
 
 ## What I've been working on
 
+Short videos of a few of these are in [demos](demos).
+
 **Recipe Recommender** ([try it](https://reciperecommender.tech), [code](https://github.com/ArunSisarran/Capstone-Project))
 Take a picture of your fridge and get recipes you can make with what's in it. This was my capstone with Arun Sisarran and Irene He He. I did the backend in FastAPI and Postgres: accounts, password resets, matching recipes to ingredients, and importing recipes from TheMealDB. I also put it online, on a VPS with Docker and Caddy.
 
